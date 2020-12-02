@@ -1,1 +1,1 @@
-Welcome to the wiki_practice wiki!
+관련 문서를 정리합니다.
